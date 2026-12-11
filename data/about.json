@@ -1,0 +1,34 @@
+{
+ "region": "제주 제주시 아라동",
+ "nameEn": "Jeju International University",
+ "added": "2026-12-11",
+ "rank": 222,
+ "total": 415,
+ "nearby": [
+  {
+   "code": "JEJU",
+   "campus": "제주대학교 아라캠퍼스",
+   "km": 1.7
+  },
+  {
+   "code": "JEJU-SARA",
+   "campus": "제주대학교 사라캠퍼스",
+   "km": 8.4
+  },
+  {
+   "code": "JEJU-HALLA",
+   "campus": "제주한라대학교",
+   "km": 9.7
+  },
+  {
+   "code": "JEJU-TOURISM",
+   "campus": "제주관광대학교",
+   "km": 12.6
+  },
+  {
+   "code": "DAH",
+   "campus": "동아보건대학교",
+   "km": 143.4
+  }
+ ]
+}
